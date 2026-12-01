@@ -1,99 +1,104 @@
 # Job results for: `(inurl:careers OR inurl:jobs) (inurl:open OR inurl:positions OR inurl:listings OR inurl:vacancies OR inurl:search)`
 
-_Engine: serpapi  |  Generated: 2026-11-30T06:08:13.585395+00:00  |  Results: 43_
+_Engine: serpapi  |  Generated: 2026-12-01T14:14:37.839839+00:00  |  Results: 45_
 
 **Search metadata**:
 - source: serpapi
 - fetched: 50
-- deduped: 43
+- deduped: 45
 
 ## Results grouped by domain
 
-### www.indeed.com — 18 result(s)
+### www.indeed.com — 29 result(s)
 
-- [Now Hiring: 85000 Jobs in Louisiana](https://www.indeed.com/l-louisiana-jobs.html)  
-  - _Browse 85671 jobs in Louisiana. New jobs posted today. Apply now and find your next opportunity on Indeed.com. $55K–$62.5K/year)_
-- [Now Hiring: 97000 Jobs in Maryland](https://www.indeed.com/m/jobs?l=Maryland) — `jobs`  
-  - _Browse 97160 jobs in Maryland. New jobs posted today. Apply now and find your next opportunity on Indeed.com. From $51.38 an hour … $19 - $36 an hour_
-- [900 Immediate Openings Jobs in Indianapolis, IN](https://www.indeed.com/q-immediate-openings-l-indianapolis,-in-jobs.html)  
-  - _Immediate openings jobs in Indianapolis, IN ; Billing Assistant / Personal Assistant-* Immediate Hiring · Indiana Health Group · $25.14 - $30.28 an hour. Full-time ..._
+- [jobs in New Orleans, LA](https://www.indeed.com/l-new-orleans,-la-jobs.html)  
+  - _Browse 27114 jobs in New Orleans, LA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [800 Immediate Openings Jobs in Indianapolis, IN](https://www.indeed.com/q-immediate-openings-l-indianapolis,-in-jobs.html)  
+  - _Browse 867 Immediate Openings jobs in Indianapolis, IN. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 92000 Jobs in Denver, CO](https://www.indeed.com/l-denver,-co-jobs.html)  
+  - _Browse 92333 jobs in Denver, CO. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Job search jobs in Indianapolis, IN](https://www.indeed.com/q-job-search-l-indianapolis,-in-jobs.html)  
+  - _Browse 1006 Job Search jobs in Indianapolis, IN. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Immediate openings jobs in Denver, CO](https://www.indeed.com/q-immediate-openings-l-denver,-co-jobs.html)  
+  - _Browse 1321 Immediate Openings jobs in Denver, CO. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Company Search | Indeed.com](https://www.indeed.com/companies/search) — `search`  
+  - _Search by company to find available jobs and read reviews from current and past employees._
+- [Now Hiring: 100 Google Jobs in Smyrna, GA](https://www.indeed.com/q-google-l-smyrna,-ga-jobs.html)  
+  - _Browse 160 Google jobs in Smyrna, GA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 25 Google Search Jobs in Dayton, OH](https://www.indeed.com/q-google-search-l-dayton,-oh-jobs.html)  
+  - _Browse 27 Google Search jobs in Dayton, OH. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
 - [Now Hiring: 100 Google Jobs in Vinings, GA](https://www.indeed.com/q-google-l-vinings,-ga-jobs.html)  
-  - _Browse 173 Google jobs in Vinings, GA. $79,000 - $112,000 a year Full-time - $52.55 an hour_
-- [Now Hiring: 100 Google Jobs in Dobbins ARB, GA](https://www.indeed.com/q-google-l-dobbins-arb,-ga-jobs.html)  
-  - _Browse 160 Google jobs in Dobbins ARB, GA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Currently hiring jobs in Atlanta, GA](https://www.indeed.com/q-currently-hiring-l-atlanta,-ga-jobs.html)  
-  - _Browse 7994 Currently Hiring jobs in Atlanta, GA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [I web jobs in Washington, DC](https://www.indeed.com/q-i-web-l-washington,-dc-jobs.html)  
-  - _Browse 7237 I Web jobs in Washington, DC. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+  - _Browse 146 Google jobs in Vinings, GA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 300 Search Jobs in Naples, FL](https://www.indeed.com/q-search-l-naples,-fl-jobs.html)  
+  - _Browse 304 Search jobs in Naples, FL. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 30000 Jobs in Knoxville, TN](https://www.indeed.com/m/jobs?l=Knoxville%2C+TN) — `jobs`  
+  - _Browse 30171 jobs in Knoxville, TN. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Career jobs in Atlanta, GA](https://www.indeed.com/q-career-l-atlanta,-ga-jobs.html)  
+  - _Browse 41873 Career jobs in Atlanta, GA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [All jobs hiring jobs in Indianapolis, IN](https://www.indeed.com/q-all-jobs-hiring-l-indianapolis,-in-jobs.html)  
+  - _Browse 49504 All Jobs Hiring jobs in Indianapolis, IN. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
 - [Now Hiring: 100 Web Jobs in Indianapolis, IN](https://www.indeed.com/q-web-l-indianapolis,-in-jobs.html)  
   - _Browse 118 Web jobs in Indianapolis, IN. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 100 Web Jobs in Oklahoma City, OK](https://www.indeed.com/q-web-l-oklahoma-city,-ok-jobs.html)  
-  - _Browse 199 Web jobs in Oklahoma City, OK. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [75 Search Online Jobs, Employment in Spokane, WA](https://www.indeed.com/q-search-online-l-spokane,-wa-jobs.html)  
-  - _75 Search Online jobs in Spokane, WA. Apply to Call Center Representative, Quality Assurance Analyst, Neurologist and more. Hiring now on Indeed.com._
-- [Now Hiring: 100 HTML Jobs in Irondale, GA](https://www.indeed.com/q-html-l-irondale,-ga-jobs.html)  
-  - _Browse 181 HTML jobs in Irondale, GA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 600 Google Jobs in Hicksville, NY](https://www.indeed.com/q-google-l-hicksville,-ny-jobs.html)  
-  - _Browse 678 Google jobs in Hicksville, NY. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 100 Website Jobs in West Palm Beach, FL](https://www.indeed.com/q-website-l-west-palm-beach,-fl-jobs.html)  
-  - _Browse 177 Website jobs in West Palm Beach, FL. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Entry Level Web Jobs, Employment in Indianapolis, IN](https://www.indeed.com/q-entry-level-web-l-indianapolis,-in-jobs.html)  
-  - _Browse 14 Entry Level Web jobs in Indianapolis, IN. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [100 Google Search Jobs & Work in Houston, TX](https://www.indeed.com/q-google-search-l-houston,-tx-jobs.html?start=10)  
-  - _148 Google Search jobs available in Houston, TX on Indeed.com. Apply to SEO Specialist, Digital Marketer, Digital Marketing Manager and more!_
-- [Now Hiring: 600 Website Jobs in Naperville, IL](https://www.indeed.com/q-website-l-naperville,-il-jobs.html)  
-  - _Browse 652 Website jobs in Naperville, IL. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Full time jobs in Maryland](https://www.indeed.com/q-full-time-l-maryland-jobs.html)  
-  - _Browse 61652 Full Time jobs in Maryland. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 100 Google Jobs in Broadview, IL](https://www.indeed.com/q-google-l-broadview,-il-jobs.html)  
-  - _Browse 157 Google jobs in Broadview, IL. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 300 Web Jobs in Indianola, PA](https://www.indeed.com/q-web-l-indianola,-pa-jobs.html)  
+  - _Browse 362 Web jobs in Indianola, PA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 700 Url Jobs in Michigan](https://www.indeed.com/q-url-l-michigan-jobs.html)  
+  - _Browse 797 Url jobs in Michigan. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 100 Browser Jobs in Olympia, WA](https://www.indeed.com/q-browser-l-olympia,-wa-jobs.html)  
+  - _Browse 126 Browser jobs in Olympia, WA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 300 Web Jobs in Warren, MI](https://www.indeed.com/q-web-l-warren,-mi-jobs.html)  
+  - _Browse 391 Web jobs in Warren, MI. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Website jobs in Brooklyn, NY](https://www.indeed.com/q-website-l-brooklyn,-ny-jobs.html)  
+  - _Browse 1388 Website jobs in Brooklyn, NY. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 700 Web Jobs in Plano, TX](https://www.indeed.com/q-web-l-plano,-tx-jobs.html)  
+  - _Browse 773 Web jobs in Plano, TX. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Search jobs in Raleigh-Durham, NC](https://www.indeed.com/q-search-l-raleigh-durham,-nc-jobs.html)  
+  - _Browse 2341 Search jobs in Raleigh-Durham, NC. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 200 Website Jobs in Bradenton, FL](https://www.indeed.com/q-website-l-bradenton,-fl-jobs.html)  
+  - _Browse 201 Website jobs in Bradenton, FL. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 500 Web Jobs in Indiana](https://www.indeed.com/q-web-l-indiana-jobs.html)  
+  - _Positions in software development · Database Administrator, SQL Server and MySQL · Senior Database Administrator, Oracle and SQL Server · Contract QA Engineer - AI ..._
+- [Web site jobs in Washington, DC](https://www.indeed.com/q-web-site-l-washington,-dc-jobs.html)  
+  - _Expertise includes HTML5, CSS3, jQuery, JavaScript, PHP, MySQL, and WordPress. To find out more, download the full job description. To submit a cover letter and ..._
+- [Entry web jobs in Vernon Hills, IL](https://www.indeed.com/q-entry-web-l-vernon-hills,-il-jobs.html)  
+  - _Browse 4535 Entry Web jobs in Vernon Hills, IL. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 75 Website Jobs in Iowa City, IA](https://www.indeed.com/q-website-l-iowa-city,-ia-jobs.html)  
+  - _Browse 80 Website jobs in Iowa City, IA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 50 Web Jobs in Greenville, SC](https://www.indeed.com/q-web-l-greenville,-sc-jobs.html)  
+  - _Browse 69 Web jobs in Greenville, SC. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 400 Web Jobs in Manchester, MD](https://www.indeed.com/q-web-l-manchester,-md-jobs.html)  
+  - _Browse 414 Web jobs in Manchester, MD. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 200 Website Jobs in Raleigh-Durham, NC](https://www.indeed.com/q-website-l-raleigh-durham,-nc-jobs.html)  
+  - _Browse 205 Website jobs in Raleigh-Durham, NC. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
 
-### www.linkedin.com — 7 result(s)
+### www.ziprecruiter.com — 4 result(s)
 
-- [Jobs Jobs in Denver (11000+ Open Roles)](https://www.linkedin.com/jobs/jobs-in-denver-co) — `jobs`  
-  - _11,000+ Jobs in Denver · General Laborer · Crew Member · Repair and Tool Technician · Repair and Tool Technician · General Opportunity · Crew Member · Crew Member._
-- [Jobs Jobs in Florida (11000+ Open Roles)](https://www.linkedin.com/jobs/jobs-in-florida) — `jobs`  
-  - _11,000+ Jobs in Florida · Repair and Tool Technician · Repair and Tool Technician · Crew Member · Crew Member · Drywall Technician · Dishwasher · ID Checker Hollywood._
-- [Google Jobs in Jacksonville (748 Open Roles)](https://www.linkedin.com/jobs/google-jobs-jacksonville-fl) — `jobs`  
-  - _Today's top 748 Google jobs in Jacksonville. Leverage your professional network, and get hired. New Google jobs added daily._
-- [Google Google Jobs in Chicago (3000+ Open Roles)](https://www.linkedin.com/jobs/google-google-jobs-chicago-il) — `jobs`  
-  - _Today's top 3000+ Google Google jobs in Chicago. Leverage your professional network, and get hired. New Google Google jobs added daily._
-- [3000+ Google Company Search Jobs in Pittsburgh](https://www.linkedin.com/jobs/google-company-search-jobs-pittsburgh-pa) — `jobs`  
-  - _Today's top 3000+ Google Company Search jobs in Pittsburgh. Leverage your professional network, and get hired. New Google Company Search jobs added daily._
-- [Allsearch Recruiting Jobs in Indiana (1000+ Open Roles)](https://www.linkedin.com/jobs/allsearch-recruiting-jobs-indiana) — `jobs`  
-  - _1,000+ Allsearch Recruiting Jobs in Indiana · Director of Manufacturing · Commercial Construction Project Manager · Corporate Account Manager · IT Operations ..._
-- [1000+ Google Opportunities Jobs in Birmingham](https://www.linkedin.com/jobs/google-opportunities-jobs-birmingham-al) — `jobs`  
-  - _Sr. Manager, Commissioning - Data Center · Hospital Senior Account Manager, Anti-Infectives - Birmingham, AL · Field Engineer · Assistant Site Manager, MEP · EHS ..._
-
-### www.ziprecruiter.com — 6 result(s)
-
-- [Best Websites To Look For Jobs in Indiana (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Best-Websites-To-Look-For/--in-Indiana) — `jobs`  
-  - _Browse 1000+ BEST WEBSITES TO LOOK FOR jobs hiring now in INDIANA. New openings posted daily. Apply early, get seen first & 1-click apply ..._
-- [Career Opportunity Jobs in Indianapolis, IN (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Career-Opportunity/-in-Indianapolis,IN) — `jobs`  
-  - _Browse 1000+ INDIANAPOLIS, IN CAREER OPPORTUNITY jobs hiring now. New openings posted daily. Apply early, get seen first & 1-click apply ..._
-- [$18-$23/hr Jobs in Alabama (NOW HIRING) Nov 2026](https://www.ziprecruiter.com/Jobs/--in-Alabama) — `jobs`  
-  - _Browse 1000+ jobs ($18-$23/hr) from companies in ALABAMA hiring now. New openings posted daily. Apply early, be seen first & 1-click apply ..._
-- [$26-$28/hr Jobs in Baltimore, MD (NOW HIRING) Nov 2026](https://www.ziprecruiter.com/Jobs/-in-Baltimore,MD) — `jobs`  
-  - _Browse 1000+ BALTIMORE, MD jobs ($26-$28/hr) from companies hiring now. New openings posted daily. Apply early, be seen first & 1-click apply ..._
-- [$18-$180/hr Indianapolis Jobs (NOW HIRING) Nov 2026](https://www.ziprecruiter.com/Jobs/Indianapolis) — `jobs`  
+- [Search Jobs in Conyers, GA (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Search/-in-Conyers,GA/2) — `jobs`  
+  - _Browse 1000+ CONYERS, GA SEARCH jobs ($55k-$73k) from companies hiring now. New openings posted daily. Apply early, get seen first & 1-click ..._
+- [Google Search Jobs in Fort Lauderdale, FL (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Google-Search/-in-Fort-Lauderdale,FL) — `jobs`  
+  - _Browse 263 FORT LAUDERDALE, FL GOOGLE SEARCH jobs ($60k-$80k) hiring now. New openings posted daily. Apply early, get seen first & 1-click ..._
+- [Google Search Jobs in Thornton, CO (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Google-Search/-in-Thornton,CO) — `jobs`  
+  - _Browse 319 THORNTON, CO GOOGLE SEARCH jobs ($64k-$103k) hiring now. New openings posted daily. Apply early, get seen first & 1-click apply ..._
+- [$18-$180/hr Indianapolis Jobs (NOW HIRING) Dec 2026](https://www.ziprecruiter.com/Jobs/Indianapolis) — `jobs`  
   - _Browse 1000+ INDIANAPOLIS jobs ($18-$180/hr) from companies hiring now. New openings posted daily. Apply early, be seen first & 1-click apply ..._
-- [1 Click Apply Jobs in Tennessee (NOW HIRING)](https://www.ziprecruiter.com/Jobs/1-Click-Apply/--in-Tennessee) — `jobs`  
-  - _ZippyApp is the Common Employment Application for online and mobile that allows you to apply for jobs with one click, and is being accepted at ..._
 
-### miamidadecounty.us.expertini.com — 1 result(s)
+### www.linkedin.com — 3 result(s)
 
-- [Google for Jobs Posting Guide – Miami Dade County](https://miamidadecounty.us.expertini.com/employer/google-for-jobs-faq/)  
-  - _Publish jobs in Expertini ATS. Expertini's Jobs Search Platform Simplifies Your recruitment Process and Put in Your Jobs in Front of Millions of Talent ..._
+- [Search for jobs on LinkedIn | LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a511260)  
+  - _LinkedIn helps you find relevant jobs that suit your skills and qualifications. You can either search for a job using the search field on top of the ..._
+- [Google Hiring Jobs in New Orleans (612 Open Roles)](https://www.linkedin.com/jobs/google-hiring-jobs-new-orleans-la) — `jobs`  
+  - _Today's top 612 Google Hiring jobs in New Orleans. Leverage your professional network, and get hired. New Google Hiring jobs added daily._
+- [Jobs Jobs in Minneapolis (11000+ Open Roles)](https://www.linkedin.com/jobs/jobs-in-minneapolis-mn) — `jobs`  
+  - _11,000+ Jobs in Minneapolis · Electrician · Residential Electrician · General Manager · General Manager · Crew Member · Electrical Estimator 2 - Mission Critical._
 
-### multnomahcounty.us.expertini.com — 1 result(s)
+### irtalent.com — 1 result(s)
 
-- [Google for Jobs Posting Guide – Multnomah County](https://multnomahcounty.us.expertini.com/employer/google-for-jobs-faq/)  
-  - _Publish jobs in Expertini ATS. Expertini's Jobs Search Platform Simplifies Your recruitment Process and Put in Your Jobs in Front of Millions of Talent ..._
+- [Interactive Resources | The Job You Love Awaits](https://irtalent.com/)  
+  - _We provide expert consulting, direct hire, executive search, and strategic staffing for companies around the world. As a result, we have thousands of job ..._
 
-### pittsburgh.us.expertini.com — 1 result(s)
+### mwejobs.maryland.gov — 1 result(s)
 
-- [Google for Jobs Posting Guide – Pittsburgh](https://pittsburgh.us.expertini.com/employer/google-for-jobs-faq/)  
-  - _Google for Jobs Posting Guide – Pittsburgh - Expertini Pittsburgh, United States, the job site with Intelligent proprietary tools for Job Seekers and ..._
+- [MWEJobs - Job Seeker Services - Job Search Options](https://mwejobs.maryland.gov/vosnet/jobbanks/jobsearchcriteriaquick.aspx) — `jobs`  
+  - _Please choose one of the methods below to view available job openings in the area you selected. To create an automated job search (virtual recruiter), ..._
 
 ### ssaecajoblist.sccgov.org — 1 result(s)
 
@@ -105,37 +110,27 @@ _Engine: serpapi  |  Generated: 2026-11-30T06:08:13.585395+00:00  |  Results: 43
 - [All job postings in one place](https://theirstack.com/en/job-lookup)  
   - _Search hundreds of job boards and websites for recruitment market insights. Recruitment analytics and insights to help you grow more quickly and profitably._
 
-### us.expertini.com — 1 result(s)
+### worknola.com — 1 result(s)
 
-- [Google for Jobs Posting Guide – United States](https://us.expertini.com/employer/google-for-jobs-faq/)  
-  - _Google for Jobs Posting Guide – United States - Expertini , United States, the job site with Intelligent proprietary tools for Job Seekers and Employers._
-
-### www.androidauthority.com — 1 result(s)
-
-- [Google for Jobs finds postings all across the web](https://www.androidauthority.com/google-jobs-finds-postings-across-web-773107/)  
-  - _Instead of showing its very own job postings, Google for Jobs looks within sites like Facebook, Linkedin, Monster, CareerBuilder and others._
+- [Find a Job](https://worknola.com/jobs) — `jobs`  
+  - _WorkNOLA is the leading website for professional employment listings in the Greater New Orleans region. Now powered by Greater New Orleans, ..._
 
 ### www.chooseatl.com — 1 result(s)
 
 - [Start Your Search Here: Job Opportunities in Atlanta](https://www.chooseatl.com/work/open-jobs) — `jobs`  
   - _With thousands of businesses in metro Atlanta, the right fit for you is just one search away. Find a job that will inspire you today._
 
-### www.insearchrecruiting.com — 1 result(s)
+### www.google.com — 1 result(s)
 
-- [Job Listings - Omaha](https://www.insearchrecruiting.com/job-listings/)  
-  - _Browse current job opportunities in Omaha. Professional positions in accounting, finance, HR and administration. Apply today with InSearch Recruiting._
+- [People - Google Careers](https://www.google.com/about/careers/applications/teams/people/) — `careers`  
+  - _Together, we create access to information and build products that improve people's lives. Want to be a Googler? Find your role._
 
-### www.laborfinders.com — 1 result(s)
+### www.joblist.com — 1 result(s)
 
-- [Jacksonville Jobs](https://www.laborfinders.com/browse-jobs/fl/jacksonville/)  
-  - _No information is available for this page._
+- [Joblist: Find Jobs Anywhere with the Best Job Search Site](https://www.joblist.com/)  
+  - _Your job search is about to end. Joblist is the best place to find a job, aggregating, and personalizing every listing near you so your dream job becomes a ..._
 
-### www.recruit.net — 1 result(s)
+### www.liveinlou.com — 1 result(s)
 
-- [Find jobs, build your career and recruit the best industry talent ...](https://www.recruit.net/)  
-  - _Find a job near you and start your new career. All the best opportunities with a single search. Search. Search through 5,669,073 new jobs in the USA._
-
-### x.com — 1 result(s)
-
-- [JobsInTheUS](https://x.com/jobsintheus) — `jobs`  
-  - _Local recruiting Experts. Our mission is to help job seekers find real, local, jobs where they want to work, through our state-specific employment websites._
+- [Places Hiring in Louisville KY, Jobs, Career Opportunities](https://www.liveinlou.com/jobs-list/) — `jobs`  
+  - _With more than 16,000 open jobs across every industry, the Greater Louisville region is the perfect place to start, grow, or change your career._
