@@ -1,48 +1,102 @@
 # Job results for: `(inurl:careers OR inurl:jobs) (inurl:open OR inurl:positions OR inurl:listings OR inurl:vacancies OR inurl:search)`
 
-_Engine: serpapi  |  Generated: 2026-12-16T11:01:22.807840+00:00  |  Results: 29_
+_Engine: serpapi  |  Generated: 2026-12-17T04:39:13.675894+00:00  |  Results: 40_
 
 **Search metadata**:
 - source: serpapi
-- fetched: 29
-- deduped: 29
+- fetched: 50
+- deduped: 40
 
 ## Results grouped by domain
 
-### www.indeed.com — 11 result(s)
+### support.google.com — 2 result(s)
 
-- [Indeed: Job Search](https://www.indeed.com/)  
-  - _With Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, ..._
-- [I web jobs in Washington, DC](https://www.indeed.com/q-i-web-l-washington,-dc-jobs.html)  
-  - _Browse 6765 I Web jobs in Washington, DC. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [100 Google Search Jobs & Work in Houston, TX](https://www.indeed.com/q-google-search-l-houston,-tx-jobs.html?start=10)  
-  - _148 Google Search jobs available in Houston, TX on Indeed.com. Apply to SEO Specialist, Digital Marketer, Digital Marketing Manager and more!_
-- [Now Hiring: 25 Web Jobs in Syracuse, NY](https://www.indeed.com/q-web-l-syracuse,-ny-jobs.html)  
-  - _Browse 42 Web jobs in Syracuse, NY. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 200 Website Jobs in Saint Petersburg, FL](https://www.indeed.com/q-website-l-saint-petersburg,-fl-jobs.html)  
-  - _Browse 251 Website jobs in Saint Petersburg, FL. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 200 Website Jobs in Bradenton, FL](https://www.indeed.com/q-website-l-bradenton,-fl-jobs.html)  
-  - _Browse 201 Website jobs in Bradenton, FL. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 700 Web Jobs in Philadelphia, PA](https://www.indeed.com/q-web-l-philadelphia,-pa-jobs.html)  
-  - _Browse 783 Web jobs in Philadelphia, PA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 700 Url Jobs in Michigan](https://www.indeed.com/q-url-l-michigan-jobs.html)  
-  - _Browse 797 Url jobs in Michigan. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 200 Web Jobs in Portsmouth, VA](https://www.indeed.com/q-web-l-portsmouth,-va-jobs.html)  
-  - _Browse 227 Web jobs in Portsmouth, VA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Search jobs in Raleigh-Durham, NC](https://www.indeed.com/q-search-l-raleigh-durham,-nc-jobs.html)  
-  - _Browse 2341 Search jobs in Raleigh-Durham, NC. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
-- [Now Hiring: 300 Web Jobs in Southbury, CT](https://www.indeed.com/q-web-l-southbury,-ct-jobs.html)  
-  - _Browse 321 Web jobs in Southbury, CT. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Search for jobs - Google Careers Help](https://support.google.com/googlecareers/answer/9018529?hl=en)  
+  - _Visit careers.google.com/jobs. Answer a few questions to help filter the best job matches. Note: You can skip directly to a list of jobs from any question._
+- [Search for jobs on Google](https://support.google.com/websearch/answer/7498276?hl=en)  
+  - _Find jobs near you: Search for a job with no location, like server jobs . Or enter: server jobs near me . · Find jobs elsewhere: Add the location to your search._
+
+### www.facebook.com — 2 result(s)
+
+- [How to Find Gulf School Teaching Jobs Without Degree ...](https://www.facebook.com/61576071354533/videos/-i-dont-currently-have-my-degree-authenticated-but-i-have-the-original-degree-an/4402167483428006/)  
+  - _Find Gulf School Teaching Jobs Without Degree … 1. "inurl:careers Doha school "inurl:vacancies Doha school mathematics" ""vacancies" 1. "inurl: ..._
+- [" I don't currently have my degree authenticated, but ...](https://www.facebook.com/61576071354533/posts/-i-dont-currently-have-my-degree-authenticated-but-i-have-the-original-degree-an/122199834992869045/)  
+  - _"inurl:careers Doha school "mathematics teacher"" 2. "inurl:vacancies Doha school mathematics" 3. ""careers" Doha school "teacher of ..._
+
+### allonejobs.in — 1 result(s)
+
+- [All in One Jobs - Find your dream job across 300+ job boards ...](https://allonejobs.in/)  
+  - _Search and discover jobs from LinkedIn, Indeed, Naukri, Monster, and more job platforms in one unified search engine._
+
+### blog.ongig.com — 1 result(s)
+
+- [10 of the Best Company Career Site Job Search Examples ...](https://blog.ongig.com/company-career-site/best-career-site-job-search/)  
+  - _See the best career site job search examples and learn why great job search requires more than your ATS. Improve candidate experience and ..._
 
 ### builtin.com — 1 result(s)
 
 - [Built In: Job Search & Company Research](https://builtin.com/)  
   - _Built In is a top destination for highly skilled professionals around the world. Our platform features real-time job listings and company profiles with rich ..._
 
-### jobs.workable.com — 1 result(s)
+### career.io — 1 result(s)
 
-- [Jobs by Workable](https://jobs.workable.com/)  
-  - _Search jobs using the new Job Finder from Workable. Explore thousands of open job listings hosted by Workable's all-in-one recruitment software, trusted by ..._
+- [Browse All Jobs in the US by Company, Title & Location](https://career.io/browsejobs) — `jobs`  
+  - _Find jobs on Career.io in the US organized by company name, job title, region. Easy to navigate job search catalog._
+
+### dev.to — 1 result(s)
+
+- [️‍♂️ Unlock Hidden Job Opportunities with Google Dorking](https://dev.to/nish2005karsh/unlock-hidden-job-opportunities-with-google-dorking-the-job-hunters-secret-weapon-part-1-37pp)  
+  - _inurl : – Search for specific words in the URL. inurl:"careers". filetype : – Find specific file formats like PDFs or DOCX. filetype:pdf "job ..._
+
+### en.wikipedia.org — 1 result(s)
+
+- [List of employment websites](https://en.wikipedia.org/wiki/List_of_employment_websites)  
+  - _This is a list of notable employment websites. An employment website is a web site dealing specifically with employment or careers._
+
+### github.com — 1 result(s)
+
+- [ITRecruitersachin/X-Ray-Search-Master: The Recruiter's ...](https://github.com/ITRecruitersachin/X-Ray-Search-Master)  
+  - _The Recruiter's Internet Sourcing Intelligence Hub — Boolean Search, X-Ray Search, LinkedIn, GitHub, Resumes, Technical Communities, and AI-Assisted ..._
+
+### goenumerate.pinpointhq.com — 1 result(s)
+
+- [https://goenumerate.pinpointhq.com/](https://goenumerate.pinpointhq.com/)  
+  - _No information is available for this page._
+
+### hidden-jobs.com — 1 result(s)
+
+- [Hidden Jobs | Remote, Hybrid & Onsite Job Search](https://hidden-jobs.com/)  
+  - _Search current remote, hybrid and onsite jobs by role, company and region. Hidden Jobs links each opening to its stored source so you can verify and apply._
+
+### illinoisjoblink.illinois.gov — 1 result(s)
+
+- [IllinoisJobLink.com - IllinoisJobLink.com](https://illinoisjoblink.illinois.gov/)  
+  - _Use filters to find your dream job and save your search or apply right away. ... Upload your resume or make a new one from scratch with our resume wizard._
+
+### in.indeed.com — 1 result(s)
+
+- [100 Work From Home USA Job Vacancies in Indore Cat, ...](https://in.indeed.com/q-work-from-home-usa-l-indore-cat,-indore,-madhya-pradesh-jobs.html)  
+  - _115 Work From Home USA jobs available in Indore Cat, Indore, Madhya Pradesh on Indeed.com._
+
+### jobcrawl.org — 1 result(s)
+
+- [JobCrawl - Jobs Direct from Company Career Pages](https://jobcrawl.org/)  
+  - _Find jobs before they're posted on LinkedIn or Indeed. We crawl thousands of company websites so you don't have to. View Jobs._
+
+### jobs.google.com — 1 result(s)
+
+- [Job Search on Google - Get Your Job Postings on Google Today](https://jobs.google.com/about/)  
+  - _Google brings together job postings from across the web. Have your job postings found by millions of job seekers who search on Google every day._
+
+### jobs.infineon.com — 1 result(s)
+
+- [Infineon Jobs | Infineon](https://jobs.infineon.com/)  
+  - _Upload your resume and get recommended jobs based on your experience and skills._
+
+### linkrelated.com — 1 result(s)
+
+- [Careers | Join The Link Related Companies](https://linkrelated.com/careers/) — `careers`  
+  - _Explore career opportunities at The Link Related Companies. Join a dynamic team in real estate, technology, finance and digital innovation across Florida ..._
 
 ### medium.com — 1 result(s)
 
@@ -54,40 +108,70 @@ _Engine: serpapi  |  Generated: 2026-12-16T11:01:22.807840+00:00  |  Results: 29
 - [12 Top Job Boards and Job Search Sites in the U.S. for 2026](https://scionstaffing.com/the-most-popular-job-board-websites/)  
   - _Compare 12 top U.S. job boards and search resources for 2026, plus application strategy, scam protection, and guidance for employers._
 
-### support.google.com — 1 result(s)
+### theundercoverrecruiter.com — 1 result(s)
 
-- [Search for jobs - Google Careers Help](https://support.google.com/googlecareers/answer/9018529?hl=en)  
-  - _Visit careers.google.com/jobs. Answer a few questions to help filter the best job matches. Note: You can skip directly to a list of jobs from any question._
+- [How to Find Hidden Jobs with an Easy Google Search](https://theundercoverrecruiter.com/find-hidden-jobs-google/)  
+  - _Find unadvertised jobs online by using a clever Google search technique. Search corporate Applicant Tracking Systems for jobs with this ..._
 
 ### www.careerbuilder.com — 1 result(s)
 
 - [CareerBuilder® - Search Jobs Hiring Now](https://www.careerbuilder.com/)  
   - _Find your next job with CareerBuilder. Browse millions of recent job listings, upload your resume, get job alerts & let employers find you today._
 
-### www.careeronestop.org — 1 result(s)
+### www.enetemployer.com — 1 result(s)
 
-- [Job Search](https://www.careeronestop.org/JobSearch/job-search.aspx) — `jobs`  
-  - _Plan your job search. Create a job search plan · Gather your documents · Your knowledge, skills, and abilities (KSAs) · Research employers._
-
-### www.facebook.com — 1 result(s)
-
-- [How to Find Gulf School Teaching Jobs Without Degree ...](https://www.facebook.com/61576071354533/videos/-i-dont-currently-have-my-degree-authenticated-but-i-have-the-original-degree-an/4402167483428006/)  
-  - _Find Gulf School Teaching Jobs Without Degree … 1. "inurl:careers Doha school "inurl:vacancies Doha school mathematics" ""vacancies" 1. "inurl: ..._
+- [Link a job posting to your website or an online location](https://www.enetemployer.com/help/topics/recruitment/link-a-job-posting-online/index.html)  
+  - _Link a job posting to your website or an online location. For this tutorial, we will show you how to direct applicants to your job posting via a hyperlink._
 
 ### www.google.com — 1 result(s)
 
 - [Search for your career at Google.](https://www.google.com/about/careers/applications/) — `careers`  
   - _Join Google Careers and build what's next, today. Explore career opportunities in engineering, design, sales, hardware, and more. Make a global impact with ..._
 
+### www.illinoisworknet.com — 1 result(s)
+
+- [Job Openings & Recruiting Illinois workNet JobFinder](https://www.illinoisworknet.com/jobfinder)  
+  - _The Illinois workNet Center System, an American Job Center, is an equal opportunity employer/program. Auxiliary aids and services are available upon request to ..._
+
+### www.indeed.com — 1 result(s)
+
+- [Indeed: Job Search](https://www.indeed.com/)  
+  - _With Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, ..._
+
+### www.indianacareerconnect.com — 1 result(s)
+
+- [Indiana Career Connect](https://www.indianacareerconnect.com/)  
+  - _Indiana Career Connect - Complete set of employment tools for job seekers in Indiana. Search jobs, create résumés, find education and training._
+
+### www.itjobsweb.com — 1 result(s)
+
+- [ITJobsWeb.com - The #1 Source for Tech Job Postings ...](https://www.itjobsweb.com/)  
+  - _Tech Jobs, Employment, Resources for Tech Professionals. Search thousands of jobs. Browse tech careers, employment and advice._
+
+### www.link-assistant.com — 1 result(s)
+
+- [InURL Search Explained](https://www.link-assistant.com/seo-wiki/inurl-search/)  
+  - _InURL search is a query technique used to find web pages with specific words or phrases in their URLs with the help of the inurl: operator._
+
 ### www.linkedin.com — 1 result(s)
 
 - [Find US Jobs, Internships, Jobs Near Me](https://www.linkedin.com/jobs) — `jobs`  
-  - _Find the right job or internship for you · Engineering · Business Development · Finance · Administrative Assistant · Retail Associate · Customer Service · Operations ..._
+  - _Find the right job or internship for you Engineering Business Development Finance Administrative Assistant. Find a career coach near you. 1,400+ experts_
 
 ### www.marketingminer.com — 1 result(s)
 
 - [Understanding the Power of the Google inURL](https://www.marketingminer.com/en/blog/inurl-search-operator)  
   - _The "inurl" search operator is a nifty tool. You can use it in Google search to find pages containing a specific word or phrase in the URL._
+
+### www.reddit.com — 1 result(s)
+
+- [What's your favorite search engine for job listings?](https://www.reddit.com/r/TheWire/comments/6x26n4/whats_your_favorite_search_engine_for_job_listings/)  
+  - _Indeed is a website used for searching jobs online. Omar was know for having "oh indeed" as a catchphrase. In this context OP is imagining a ..._
+
+### www.simplyhired.com — 1 result(s)
+
+- [SimplyHired: Job Search Engine](https://www.simplyhired.com/)  
+  - _Browse SimplyHired for jobs, view local and national salary information, discover companies, and learn about the job market in a specific city._
 
 ### www.snagajob.com — 1 result(s)
 
@@ -104,10 +188,10 @@ _Engine: serpapi  |  Generated: 2026-12-16T11:01:22.807840+00:00  |  Results: 29
 - [Ladders: High Paying Professional & Executive Jobs ...](https://www.theladders.com/)  
   - _Upload your resume, confirm your details, choose your jobs, and let us handle the applications. We save you time and get you closer to offers. Get Started._
 
-### www.workintexas.com — 1 result(s)
+### www.workindia.in — 1 result(s)
 
-- [Job Seeker Services - Job Search Options - Standard ...](https://www.workintexas.com/vosnet/jobbanks/jobsearchcriteriaquick.aspx) — `jobs`  
-  - _To create an automated job search (virtual recruiter), select criteria below, perform the search and then save your search at the bottom of the results screen._
+- [Indore Jobs December 2026 – 1538+ Vacancies in MP's ...](https://www.workindia.in/jobs-in-indore/) — `jobs`  
+  - _Find 1538+ jobs in Indore across IT, Pharma, Auto, Food & Textile. Fresher, WFH & urgent vacancies in MP's commercial capital. Updated December 2026._
 
 ### www.workonward.com — 1 result(s)
 
@@ -118,8 +202,3 @@ _Engine: serpapi  |  Generated: 2026-12-16T11:01:22.807840+00:00  |  Results: 29
 
 - [How to navigate all the different postings during your job search](https://www.youtube.com/watch?v=xqEdPQEvxxk)  
   - _Here's what you need to know the next time you are in the search for a new job._
-
-### www.ziprecruiter.com — 1 result(s)
-
-- [Google Search Jobs in Spring, TX (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Google-Search/-in-Spring,TX) — `jobs`  
-  - _Browse 285 SPRING, TX GOOGLE SEARCH jobs ($56k-$89k) hiring now. New openings posted daily. Apply early, get seen first & 1-click apply today!_
