@@ -1,127 +1,120 @@
 # Job results for: `(inurl:careers OR inurl:jobs) (inurl:open OR inurl:positions OR inurl:listings OR inurl:vacancies OR inurl:search)`
 
-_Engine: serpapi  |  Generated: 2026-12-17T04:39:13.675894+00:00  |  Results: 40_
+_Engine: serpapi  |  Generated: 2026-12-18T03:55:56.386672+00:00  |  Results: 44_
 
 **Search metadata**:
 - source: serpapi
 - fetched: 50
-- deduped: 40
+- deduped: 44
 
 ## Results grouped by domain
 
-### support.google.com — 2 result(s)
+### www.indeed.com — 9 result(s)
 
-- [Search for jobs - Google Careers Help](https://support.google.com/googlecareers/answer/9018529?hl=en)  
-  - _Visit careers.google.com/jobs. Answer a few questions to help filter the best job matches. Note: You can skip directly to a list of jobs from any question._
-- [Search for jobs on Google](https://support.google.com/websearch/answer/7498276?hl=en)  
-  - _Find jobs near you: Search for a job with no location, like server jobs . Or enter: server jobs near me . · Find jobs elsewhere: Add the location to your search._
+- [Indeed: Job Search](https://www.indeed.com/)  
+  - _With Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, ..._
+- [Now Hiring: 300 Web Jobs in Indianola, PA](https://www.indeed.com/q-web-l-indianola,-pa-jobs.html)  
+  - _Browse 362 Web jobs in Indianola, PA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [100 Google Search Jobs & Work in Houston, TX](https://www.indeed.com/q-google-search-l-houston,-tx-jobs.html?start=10)  
+  - _148 Google Search jobs available in Houston, TX on Indeed.com. Apply to SEO Specialist, Digital Marketer, Digital Marketing Manager and more!_
+- [Now Hiring: 100 Website Jobs in Norman, OK](https://www.indeed.com/q-website-l-norman,-ok-jobs.html)  
+  - _Browse 101 Website jobs in Norman, OK. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 25 HTML Jobs in Rochelle, VA](https://www.indeed.com/q-html-l-rochelle,-va-jobs.html)  
+  - _Browse 36 HTML jobs in Rochelle, VA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 300 Google Jobs in Issaquah, WA](https://www.indeed.com/q-google-l-issaquah,-wa-jobs.html)  
+  - _Browse 317 Google jobs in Issaquah, WA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 100 Web Jobs in Colorado Springs, CO](https://www.indeed.com/q-web-l-colorado-springs,-co-jobs.html)  
+  - _Browse 157 Web jobs in Colorado Springs, CO. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 50 Search Online Jobs in Spokane, WA](https://www.indeed.com/q-search-online-l-spokane,-wa-jobs.html)  
+  - _Browse 65 Search Online jobs in Spokane, WA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
+- [Now Hiring: 100 Search Jobs in Roanoke, VA](https://www.indeed.com/q-search-l-roanoke,-va-jobs.html)  
+  - _Browse 192 Search jobs in Roanoke, VA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
 
-### www.facebook.com — 2 result(s)
+### www.ziprecruiter.com — 4 result(s)
 
-- [How to Find Gulf School Teaching Jobs Without Degree ...](https://www.facebook.com/61576071354533/videos/-i-dont-currently-have-my-degree-authenticated-but-i-have-the-original-degree-an/4402167483428006/)  
-  - _Find Gulf School Teaching Jobs Without Degree … 1. "inurl:careers Doha school "inurl:vacancies Doha school mathematics" ""vacancies" 1. "inurl: ..._
-- [" I don't currently have my degree authenticated, but ...](https://www.facebook.com/61576071354533/posts/-i-dont-currently-have-my-degree-authenticated-but-i-have-the-original-degree-an/122199834992869045/)  
-  - _"inurl:careers Doha school "mathematics teacher"" 2. "inurl:vacancies Doha school mathematics" 3. ""careers" Doha school "teacher of ..._
+- [$29-$57/hr Best Websites To Look For Jobs Philadelphia, PA](https://www.ziprecruiter.com/Jobs/Best-Websites-To-Look-For/-in-Philadelphia,PA) — `jobs`  
+  - _Browse 1000+ PHILADELPHIA, PA BEST WEBSITES TO LOOK FOR jobs ($29-$57/hr) hiring now. New openings daily. Entry-level Auto Technician Camden, NJ ..._
+- [Google Search Jobs in Indianapolis, IN (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Google-Search/-in-Indianapolis,IN) — `jobs`  
+  - _Browse 160 INDIANAPOLIS, IN GOOGLE SEARCH jobs ($60k-$143k) hiring now. New openings posted daily. Apply early, get seen first & 1-click apply ..._
+- [Google Search Jobs in Miami, FL (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Google-Search/-in-Miami,FL) — `jobs`  
+  - _Browse 303 MIAMI, FL GOOGLE SEARCH jobs ($60k-$96k) hiring now. New openings posted daily. Apply early, get seen first & 1-click apply today!_
+- [Google Search Jobs in Virginia Beach, VA (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Google-Search/-in-Virginia-Beach,VA) — `jobs`  
+  - _Browse 135 VIRGINIA BEACH, VA GOOGLE SEARCH jobs ($60k-$95k) hiring now. New openings posted daily. Apply early, get seen first & 1-click ..._
 
-### allonejobs.in — 1 result(s)
+### ageloire.wordpress.com — 1 result(s)
 
-- [All in One Jobs - Find your dream job across 300+ job boards ...](https://allonejobs.in/)  
-  - _Search and discover jobs from LinkedIn, Indeed, Naukri, Monster, and more job platforms in one unified search engine._
-
-### blog.ongig.com — 1 result(s)
-
-- [10 of the Best Company Career Site Job Search Examples ...](https://blog.ongig.com/company-career-site/best-career-site-job-search/)  
-  - _See the best career site job search examples and learn why great job search requires more than your ATS. Improve candidate experience and ..._
+- [The 11 Best Job Search Sites for Your Industry & Goals](https://ageloire.wordpress.com/2019/02/07/the-11-best-job-search-sites-for-your-industry-goals/)  
+  - _Or perhaps you're more of a networking kind of person when looking or hiring for a job: frequenting marketing events to get some face time with ..._
 
 ### builtin.com — 1 result(s)
 
 - [Built In: Job Search & Company Research](https://builtin.com/)  
   - _Built In is a top destination for highly skilled professionals around the world. Our platform features real-time job listings and company profiles with rich ..._
 
-### career.io — 1 result(s)
+### career360.snhu.edu — 1 result(s)
 
-- [Browse All Jobs in the US by Company, Title & Location](https://career.io/browsejobs) — `jobs`  
-  - _Find jobs on Career.io in the US organized by company name, job title, region. Easy to navigate job search catalog._
+- [Why Networking Is SO Crucial when Job Searching | #Indeed](https://career360.snhu.edu/videos/why-networking-is-so-crucial-when-job-searching-indeed/)  
+  - _Networking doesn't have to be intimidating! If you are starting from scratch and wondering how to network, this quick video breaks down the ..._
 
-### dev.to — 1 result(s)
+### careers.usnews.com — 1 result(s)
 
-- [️‍♂️ Unlock Hidden Job Opportunities with Google Dorking](https://dev.to/nish2005karsh/unlock-hidden-job-opportunities-with-google-dorking-the-job-hunters-secret-weapon-part-1-37pp)  
-  - _inurl : – Search for specific words in the URL. inurl:"careers". filetype : – Find specific file formats like PDFs or DOCX. filetype:pdf "job ..._
+- [Best Job Search Sites | Careers | U.S. News](https://careers.usnews.com/advice/outside-voices-careers/articles/best-job-search-sites)  
+  - _Job search sites save you time so you can focus on other aspects of job-hunting, such as networking and researching companies._
 
-### en.wikipedia.org — 1 result(s)
+### dorkplus.com — 1 result(s)
 
-- [List of employment websites](https://en.wikipedia.org/wiki/List_of_employment_websites)  
-  - _This is a list of notable employment websites. An employment website is a web site dealing specifically with employment or careers._
+- [Google inurl: Search Operator Generator](https://dorkplus.com/tools/google-inurl-search) — `search`  
+  - _Generate Google inurl: queries for URL words and route patterns. Add an authorized domain, keywords and filters locally for free._
 
-### github.com — 1 result(s)
+### findyourfuture.sc.gov — 1 result(s)
 
-- [ITRecruitersachin/X-Ray-Search-Master: The Recruiter's ...](https://github.com/ITRecruitersachin/X-Ray-Search-Master)  
-  - _The Recruiter's Internet Sourcing Intelligence Hub — Boolean Search, X-Ray Search, LinkedIn, GitHub, Resumes, Technical Communities, and AI-Assisted ..._
+- [Places to Post My Jobs - Find Your Future SC - South Carolina](https://findyourfuture.sc.gov/places-post-my-jobs) — `jobs`  
+  - _If you are looking to post a job, learn more about the labor market in your area, or streamline your hiring process, SCWOS has everything you need and more._
+
+### fr.scribd.com — 1 result(s)
+
+- [Google Boolean Search Operators Guide | PDF](https://fr.scribd.com/document/515343369/one-page-tip-sheet-boolean-google-irina-shamaeva)  
+  - _inurl: Search for keywords or phrases in page URL's (shown as green text in Google search results): [inurl:careers] the word “careers” must appear in the URL_
 
 ### goenumerate.pinpointhq.com — 1 result(s)
 
 - [https://goenumerate.pinpointhq.com/](https://goenumerate.pinpointhq.com/)  
   - _No information is available for this page._
 
-### hidden-jobs.com — 1 result(s)
+### hiringcafe.com — 1 result(s)
 
-- [Hidden Jobs | Remote, Hybrid & Onsite Job Search](https://hidden-jobs.com/)  
-  - _Search current remote, hybrid and onsite jobs by role, company and region. Hidden Jobs links each opening to its stored source so you can verify and apply._
-
-### illinoisjoblink.illinois.gov — 1 result(s)
-
-- [IllinoisJobLink.com - IllinoisJobLink.com](https://illinoisjoblink.illinois.gov/)  
-  - _Use filters to find your dream job and save your search or apply right away. ... Upload your resume or make a new one from scratch with our resume wizard._
-
-### in.indeed.com — 1 result(s)
-
-- [100 Work From Home USA Job Vacancies in Indore Cat, ...](https://in.indeed.com/q-work-from-home-usa-l-indore-cat,-indore,-madhya-pradesh-jobs.html)  
-  - _115 Work From Home USA jobs available in Indore Cat, Indore, Madhya Pradesh on Indeed.com._
-
-### jobcrawl.org — 1 result(s)
-
-- [JobCrawl - Jobs Direct from Company Career Pages](https://jobcrawl.org/)  
-  - _Find jobs before they're posted on LinkedIn or Indeed. We crawl thousands of company websites so you don't have to. View Jobs._
-
-### jobs.google.com — 1 result(s)
-
-- [Job Search on Google - Get Your Job Postings on Google Today](https://jobs.google.com/about/)  
-  - _Google brings together job postings from across the web. Have your job postings found by millions of job seekers who search on Google every day._
-
-### jobs.infineon.com — 1 result(s)
-
-- [Infineon Jobs | Infineon](https://jobs.infineon.com/)  
-  - _Upload your resume and get recommended jobs based on your experience and skills._
-
-### linkrelated.com — 1 result(s)
-
-- [Careers | Join The Link Related Companies](https://linkrelated.com/careers/) — `careers`  
-  - _Explore career opportunities at The Link Related Companies. Join a dynamic team in real estate, technology, finance and digital innovation across Florida ..._
+- [Paid Search Jobs in Philadelphia, PA](https://hiringcafe.com/jobs/paid-search-philadelphia-pa) — `jobs`  
+  - _Browse 24 open paid search jobs in Philadelphia, PA from companies hiring now on HiringCafe. $130k-$300k/yr On-SiteFull Time HiringCafe … take on Indeed and ..._
 
 ### medium.com — 1 result(s)
 
 - [Google inurl: through an API, with Python | by Aiden Lin](https://medium.com/@aggiodaabrekkibahr/finding-pages-by-words-in-the-url-google-inurl-through-an-api-with-python-4eb71971f483)  
   - _Put inurl:pricing or inurl:careers inside q when calling a google inurl search api, and Google prioritizes pages whose URL contains that token._
 
-### scionstaffing.com — 1 result(s)
+### nexusitgroup.com — 1 result(s)
 
-- [12 Top Job Boards and Job Search Sites in the U.S. for 2026](https://scionstaffing.com/the-most-popular-job-board-websites/)  
-  - _Compare 12 top U.S. job boards and search resources for 2026, plus application strategy, scam protection, and guidance for employers._
+- [Best IT Job Search Websites](https://nexusitgroup.com/best-it-job-search-websites/)  
+  - _You can find all kinds of IT job listings online. In the article we review the best IT job search websites for landing your next tech job._
 
-### theundercoverrecruiter.com — 1 result(s)
+### pacareerlinkphl.org — 1 result(s)
 
-- [How to Find Hidden Jobs with an Easy Google Search](https://theundercoverrecruiter.com/find-hidden-jobs-google/)  
-  - _Find unadvertised jobs online by using a clever Google search technique. Search corporate Applicant Tracking Systems for jobs with this ..._
+- [Business Services - PA CareerLink® ...](https://pacareerlinkphl.org/business-services/)  
+  - _PA CareerLink® staff offer assistance to post job openings ・ call 1-833-750-5627 ・ provides access to talent through free job postings, pre-screening, and ..._
+
+### reqcore.com — 1 result(s)
+
+- [Career Page SEO: Get Your Job Listings Found on Google](https://reqcore.com/blog/career-page-seo)  
+  - _Optimize your career page for search engines. Learn how to get each job listing indexed, rank in Google for Jobs, and drive organic ..._
+
+### support.google.com — 1 result(s)
+
+- [Search for jobs - Google Careers Help](https://support.google.com/googlecareers/answer/9018529?hl=en)  
+  - _Visit careers.google.com/jobs. Answer a few questions to help filter the best job matches. Note: You can skip directly to a list of jobs from any question._
 
 ### www.careerbuilder.com — 1 result(s)
 
-- [CareerBuilder® - Search Jobs Hiring Now](https://www.careerbuilder.com/)  
-  - _Find your next job with CareerBuilder. Browse millions of recent job listings, upload your resume, get job alerts & let employers find you today._
-
-### www.enetemployer.com — 1 result(s)
-
-- [Link a job posting to your website or an online location](https://www.enetemployer.com/help/topics/recruitment/link-a-job-posting-online/index.html)  
-  - _Link a job posting to your website or an online location. For this tutorial, we will show you how to direct applicants to your job posting via a hyperlink._
+- [8100+ Jobs in Philadelphia, PA](https://www.careerbuilder.com/jobs-in-philadelphia,pa) — `jobs`  
+  - _Apply today or Upload your resume and be found by top employers. Browse 8100+ jobs in Philadelphia, PA hiring now at CareerBuilder®._
 
 ### www.google.com — 1 result(s)
 
@@ -131,27 +124,22 @@ _Engine: serpapi  |  Generated: 2026-12-17T04:39:13.675894+00:00  |  Results: 40
 ### www.illinoisworknet.com — 1 result(s)
 
 - [Job Openings & Recruiting Illinois workNet JobFinder](https://www.illinoisworknet.com/jobfinder)  
-  - _The Illinois workNet Center System, an American Job Center, is an equal opportunity employer/program. Auxiliary aids and services are available upon request to ..._
+  - _Illinois workNet JobFinder ; Registered Nurse Resident Telemetry, Ascension Health, Hoffman Estates, IL, 12/17/26, 3:33 AM, https://de.jobsyn.org/ ..._
 
-### www.indeed.com — 1 result(s)
+### www.inc.com — 1 result(s)
 
-- [Indeed: Job Search](https://www.indeed.com/)  
-  - _With Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, ..._
+- [The 16 Best Job Search Engines in 2019 - Inc. Magazine](https://www.inc.com/larry-kim/the-16-best-job-search-engines-in-2019.html)  
+  - _This website features job openings, company profiles and reviews, salary listings, and so on. Indeed was designed to connect job seekers and ..._
 
-### www.indianacareerconnect.com — 1 result(s)
+### www.inhersight.com — 1 result(s)
 
-- [Indiana Career Connect](https://www.indianacareerconnect.com/)  
-  - _Indiana Career Connect - Complete set of employment tools for job seekers in Indiana. Search jobs, create résumés, find education and training._
+- [A Comprehensive List of Job Search Sites](https://www.inhersight.com/blog/guide/job-search-sites)  
+  - _A comprehensive list of all the places online you can search for jobs, find freelance work, get matched to employers, or find flexible work opportunities._
 
-### www.itjobsweb.com — 1 result(s)
+### www.learnhowtobecome.org — 1 result(s)
 
-- [ITJobsWeb.com - The #1 Source for Tech Job Postings ...](https://www.itjobsweb.com/)  
-  - _Tech Jobs, Employment, Resources for Tech Professionals. Search thousands of jobs. Browse tech careers, employment and advice._
-
-### www.link-assistant.com — 1 result(s)
-
-- [InURL Search Explained](https://www.link-assistant.com/seo-wiki/inurl-search/)  
-  - _InURL search is a query technique used to find web pages with specific words or phrases in their URLs with the help of the inurl: operator._
+- [15 Best Job Search Sites Tailored For Your Career Goals](https://www.learnhowtobecome.org/career-resource-center/15-best-job-search-sites/)  
+  - _We compiled a list of the must-have job boards across the web. Do they all have the features you're looking for when searching for jobs online?_
 
 ### www.linkedin.com — 1 result(s)
 
@@ -161,12 +149,17 @@ _Engine: serpapi  |  Generated: 2026-12-17T04:39:13.675894+00:00  |  Results: 40
 ### www.marketingminer.com — 1 result(s)
 
 - [Understanding the Power of the Google inURL](https://www.marketingminer.com/en/blog/inurl-search-operator)  
-  - _The "inurl" search operator is a nifty tool. You can use it in Google search to find pages containing a specific word or phrase in the URL._
+  - _In this blog post, we discuss the Google InURL search operator, how it works, and why it's a useful tool for SEO marketers. inurl search ..._
 
-### www.reddit.com — 1 result(s)
+### www.pacareerlink.pa.gov — 1 result(s)
 
-- [What's your favorite search engine for job listings?](https://www.reddit.com/r/TheWire/comments/6x26n4/whats_your_favorite_search_engine_for_job_listings/)  
-  - _Indeed is a website used for searching jobs online. Omar was know for having "oh indeed" as a catchphrase. In this context OP is imagining a ..._
+- [PA CareerLink Job Search - PACareerLink.pa.gov.](https://www.pacareerlink.pa.gov/jponline/jobseeker/searchjobs) — `jobs`  
+  - _No information is available for this page._
+
+### www.roberthalf.com — 1 result(s)
+
+- [25 Job Search Sites and Job Boards, Starting With Ours](https://www.roberthalf.com/us/en/insights/landing-job/best-job-search-sites-job-boards)  
+  - _Find a job that works for you · Robert Half · CareerBuilder · Indeed · LinkedIn · Job.com · Ladders · Glassdoor · Getwork ..._
 
 ### www.simplyhired.com — 1 result(s)
 
@@ -178,20 +171,20 @@ _Engine: serpapi  |  Generated: 2026-12-17T04:39:13.675894+00:00  |  Results: 40
 - [Job Search for Hourly & Local Jobs Hiring Now](http://www.snagajob.com/)  
   - _Search for hourly and local jobs hiring in your area with Snagajob. Find your next full-time, part-time, gig, or shift fast._
 
-### www.techfetch.com — 1 result(s)
-
-- [Techfetch - Top US IT Job Board | Tech Jobs Portal in USA](https://www.techfetch.com/)  
-  - _Techfetch is a leading tech job board serving over 2.5 million users in the US. A complete IT job portal for USA recruiters and candidates. Sign up Today!_
-
 ### www.theladders.com — 1 result(s)
 
 - [Ladders: High Paying Professional & Executive Jobs ...](https://www.theladders.com/)  
   - _Upload your resume, confirm your details, choose your jobs, and let us handle the applications. We save you time and get you closer to offers. Get Started._
 
-### www.workindia.in — 1 result(s)
+### www.upwork.com — 1 result(s)
 
-- [Indore Jobs December 2026 – 1538+ Vacancies in MP's ...](https://www.workindia.in/jobs-in-indore/) — `jobs`  
-  - _Find 1538+ jobs in Indore across IT, Pharma, Auto, Food & Textile. Fresher, WFH & urgent vacancies in MP's commercial capital. Updated December 2026._
+- [19 Best Job Search Websites for Every Career and Industry ...](https://www.upwork.com/resources/best-job-search-website)  
+  - _Find the best job search website for your career. Compare 19 top platforms for freelance, remote, entry-level, tech, and federal jobs, ..._
+
+### www.vdart.com — 1 result(s)
+
+- [20 Job Portals Starting From Ours - Find Your Next Career ...](https://www.vdart.com/what-we-do/blog/20-job-portals-starting-from-ours/)  
+  - _Looking for job opportunities? Check out our list of 20 job portals, including VDart, LinkedIn, Naukri.com, and more. Start your job search ..._
 
 ### www.workonward.com — 1 result(s)
 
