@@ -1,11 +1,11 @@
 # Job results for: `(inurl:careers OR inurl:jobs) (inurl:open OR inurl:positions OR inurl:listings OR inurl:vacancies OR inurl:search)`
 
-_Engine: serpapi  |  Generated: 2026-12-24T04:52:27.162750+00:00  |  Results: 46_
+_Engine: serpapi  |  Generated: 2026-12-25T04:38:59.378783+00:00  |  Results: 41_
 
 **Search metadata**:
 - source: serpapi
 - fetched: 50
-- deduped: 46
+- deduped: 41
 
 ## Results grouped by domain
 
@@ -13,63 +13,67 @@ _Engine: serpapi  |  Generated: 2026-12-24T04:52:27.162750+00:00  |  Results: 46
 
 - [Indeed: Job Search](https://www.indeed.com/)  
   - _With Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, ..._
-- [Now Hiring: 25 Web Jobs in Myrtle Beach, SC](https://www.indeed.com/q-web-l-myrtle-beach,-sc-jobs.html)  
-  - _Founding Engineer · Inlet · $140,000 - $220,000 a year. Full-time. Health insurance. Paid time off ; Professional Land Surveyor · ARCXIS · $100,000 - $125,000 a year._
 - [Where To Look for a Job: 11 Places and Processes](https://www.indeed.com/career-advice/finding-a-job/where-to-look-for-a-job)  
   - _11 places to look for jobs · Job fairs · Networking · Referrals · Job boards · Company websites · Association websites · Recruiting agencies · Temporary ..._
-
-### www.linkedin.com — 3 result(s)
-
-- [Find US Jobs, Internships, Jobs Near Me](https://www.linkedin.com/jobs) — `jobs`  
-  - _Find the right job or internship for you Engineering Business Development Finance Administrative Assistant. Find a career coach near you. 1,400+ experts_
-- [Find Jobs Directly on Company Career Pages | Careerflow.ai ...](https://www.linkedin.com/posts/careerflow123_most-job-searches-start-with-the-same-routine-activity-7514020049486168064-Qp2M)  
-  - _This job search hack finds the latest job posts in seconds. Step one, go to Google. Step 2. Search for your job title plus careers or jobs plus ..._
-- [9000+ Jobs In.com jobs in Richmond](https://www.linkedin.com/jobs/jobs-in.com-jobs-richmond-va) — `jobs`  
-  - _Today's top 9000+ Jobs In.com jobs in Richmond. Leverage your professional network, and get hired. New Jobs In.com jobs added daily._
-
-### www.careeronestop.org — 2 result(s)
-
-- [Job Search](https://www.careeronestop.org/JobSearch/job-search.aspx) — `jobs`  
-  - _Plan your job search. Create a job search plan · Gather your documents · Your knowledge, skills, and abilities (KSAs) · Research employers._
-- [CareerOneStop Job Finder](https://www.careeronestop.org/Toolkit/Jobs/find-jobs.aspx?frd=true) — `jobs`  
-  - _Get started on the Job Finder: Search thousands of job postings, updated daily; All postings are screened and vetted by the National Labor Exchange ..._
+- [Now Hiring: 200 Url Jobs in Seattle, WA](https://www.indeed.com/q-url-l-seattle,-wa-jobs.html)  
+  - _Browse 274 Url jobs in Seattle, WA. New jobs posted today. Apply now and find your next opportunity on Indeed.com._
 
 ### www.ziprecruiter.com — 2 result(s)
 
-- [Search Jobs in Westland, MI (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Search/-in-Westland,MI) — `jobs`  
-  - _Browse 135 WESTLAND, MI SEARCH jobs ($58k-$92k) from companies hiring now. New openings posted daily. Apply early, get seen first & 1-click ..._
 - [Job Search: Millions of US Jobs (HIRING NOW) Near You ...](https://www.ziprecruiter.com/)  
   - _Job Search: Millions of US Jobs (HIRING NOW) Near You - ZipRecruiter._
+- [Link Jobs in Bakersfield, CA (NOW HIRING)](https://www.ziprecruiter.com/Jobs/Link/-in-Bakersfield,CA) — `jobs`  
+  - _Browse 256 BAKERSFIELD, CA LINK jobs ($55-$59/hr) from companies hiring now. New openings posted daily. Apply early, get seen first & 1-click ..._
 
-### aofirs.org — 1 result(s)
+### bas.berkeleyschools.net — 1 result(s)
 
-- [How Do You Use inurl: to Find Specific Pages?](https://aofirs.org/faq/inurl-search-operator/?srsltid=AY6E961Zv3hCpWA-_SR8R8mq3Gp665X6Gcc5Jt54WIJxh1pwjodJrQzA)  
-  - _Use the inurl: operator to find pages with a word in their web address. It is useful for finding page types such as reports, press releases, ..._
+- [Job Boards - Berkeley Adult School](https://bas.berkeleyschools.net/_one-stop-not-here__trashed/job-boards/)  
+  - _The Ladders (http://www.theladders.com/careers/search) A website with career opportunities. The website contains detailed labor market information including the ..._
 
-### bethlehem.us.expertini.com — 1 result(s)
+### brummondgroupresearch.pitt.edu — 1 result(s)
 
-- [233+ Horizon Search Inc Jobs in Bethlehem, USA](https://bethlehem.us.expertini.com/jobs/in/horizon-search-inc/) — `jobs`  
-  - _233+ horizon search inc roles in Bethlehem, USA — November 2026. Local salary data, AI resume match & interview coaching — all free._
+- [Exploring Inurl: The Ultimate Guide To Mastering Google ...](https://brummondgroupresearch.pitt.edu/video/?cbvid=CZa6XoCcFrO)  
+  - _Introduction · What Is inurl: and How Does It Work? · How to Use inurl Operator for SEO and Competitor Analysis · Google Dorking Techniques with inurl for OSINT ..._
 
-### builtin.com — 1 result(s)
+### ca.linkedin.com — 1 result(s)
 
-- [Built In: Job Search & Company Research](https://builtin.com/)  
-  - _Built In is a top destination for highly skilled professionals around the world. Our platform features real-time job listings and company profiles with rich ..._
+- [515 Live In jobs in Greater Bakersfield Area](https://ca.linkedin.com/jobs/live-in-jobs-greater-seattle-area) — `jobs`  
+  - _Today's top 515 Live In jobs in Greater Bakersfield Area. Leverage your professional network, and get hired. New Live In jobs added daily._
+
+### career.io — 1 result(s)
+
+- [Browse All Jobs in the US by Company, Title & Location](https://career.io/browsejobs) — `jobs`  
+  - _Find jobs on Career.io in the US organized by company name, job title, region. Easy to navigate job search catalog._
+
+### careers.illinois.gov — 1 result(s)
+
+- [State of Illinois Employment Opportunities](https://careers.illinois.gov/)  
+  - _The State of Illinois has fulfilling career opportunities in a variety of public service sectors including but not limited to: Public Safety, Human Services, ..._
 
 ### careers.infor.com — 1 result(s)
 
 - [Infor Careers: Jobs at Infor](https://careers.infor.com/)  
-  - _Learn more about working at Infor and discover our latest career opportunities. career opportunities across diverse categories and markets. Benefits vary by ..._
+  - _Learn more about working at Infor and discover our latest career opportunities._
 
-### chromewebstore.google.com — 1 result(s)
+### careers.usnews.com — 1 result(s)
 
-- [InSearch – LinkedIn Job Search Filters - Chrome Web Store](https://chromewebstore.google.com/detail/insearch-%E2%80%93-linkedin-job-s/hocmmhmcmhnpoakchedgbbplamlfdiij?hl=en-US)  
-  - _InSearch helps you clean up LinkedIn job results so you can focus on relevant openings faster. Use it to filter jobs by posting time, hide unwanted listings, ..._
+- [Best Job Search Sites | Careers | U.S. News](https://careers.usnews.com/advice/outside-voices-careers/articles/best-job-search-sites)  
+  - _Job search sites save you time so you can focus on other aspects of job-hunting, such as networking and researching companies._
+
+### careerslist.pages.dev — 1 result(s)
+
+- [Careers List](https://careerslist.pages.dev/)  
+  - _Discover diverse job opportunities and career resources of different companies at Careers List._
 
 ### dev.to — 1 result(s)
 
 - [️‍♂️ Unlock Hidden Job Opportunities with Google Dorking](https://dev.to/nish2005karsh/unlock-hidden-job-opportunities-with-google-dorking-the-job-hunters-secret-weapon-part-1-37pp)  
   - _inurl : – Search for specific words in the URL. inurl:"careers". filetype : – Find specific file formats like PDFs or DOCX. filetype:pdf "job ..._
+
+### fr.scribd.com — 1 result(s)
+
+- [Google Boolean Search Operators Guide | PDF](https://fr.scribd.com/document/515343369/one-page-tip-sheet-boolean-google-irina-shamaeva)  
+  - _inurl: Search for keywords or phrases in page URL's (shown as green text in Google search results): [inurl:careers] the word “careers” must appear in the URL_
 
 ### github.com — 1 result(s)
 
@@ -86,20 +90,15 @@ _Engine: serpapi  |  Generated: 2026-12-24T04:52:27.162750+00:00  |  Results: 46
 - [Jobs in New York — Search NYC & Upstate Openings](https://innohirejobs.com/jobs/new-york) — `jobs`  
   - _Search jobs in New York State: finance, technology, media, healthcare and professional services in New York City, plus Albany, Buffalo and Rochester ..._
 
-### jobcrawl.org — 1 result(s)
+### jobs.infineon.com — 1 result(s)
 
-- [JobCrawl - Jobs Direct from Company Career Pages](https://jobcrawl.org/)  
-  - _Find jobs before they're posted on LinkedIn or Indeed. We crawl thousands of company websites so you don't have to. View Jobs._
+- [Infineon Jobs | Infineon](https://jobs.infineon.com/careers) — `careers`  
+  - _Upload your resume and get recommended jobs based on your experience and skills._
 
-### jobs.allsearchinc.com — 1 result(s)
+### jooble.org — 1 result(s)
 
-- [AllSearch Recruiting | Jobs in Lititz, PA](https://jobs.allsearchinc.com/jobs-in/Lititz/PA) — `jobs`  
-  - _Browse jobs in Lititz, PA at AllSearch Recruiting. Search our latest local openings and apply today._
-
-### jobs.google.com — 1 result(s)
-
-- [Job Search on Google - Get Your Job Postings on Google Today](https://jobs.google.com/about/)  
-  - _Google brings together job postings from across the web. Have your job postings found by millions of job seekers who search on Google every day._
+- [Official site jobs in Indianapolis, IN](https://jooble.org/jobs-official-site/Indianapolis%2C-IN) — `jobs`  
+  - _Active 5998 vacancies • Official site jobs in Indianapolis, IN • Competitive salary • Full-time, temporary, and part-time jobs • Job email alerts • Find ..._
 
 ### medium.com — 1 result(s)
 
@@ -109,27 +108,27 @@ _Engine: serpapi  |  Generated: 2026-12-24T04:52:27.162750+00:00  |  Results: 46
 ### openedcareer.com — 1 result(s)
 
 - [Jobs in the United States](https://openedcareer.com/jobs/in/united-states) — `jobs`  
-  - _Jobs in the United States ... 3,033 open jobs from 145 employers, read straight from their own career sites and checked every few hours. Applying is always free._
+  - _Find your next job, in any country. Free to search and free to apply. Jobs come straight from employers' own career sites. Search jobsUpload my CV._
 
-### support.google.com — 1 result(s)
+### smallbusiness.chron.com — 1 result(s)
 
-- [Search for jobs - Google Careers Help](https://support.google.com/googlecareers/answer/9018529?hl=en)  
-  - _Visit careers.google.com/jobs. Answer a few questions to help filter the best job matches. Note: You can skip directly to a list of jobs from any question._
+- [How to Use Inurl in Google Indexer](https://smallbusiness.chron.com/use-inurl-google-indexer-51726.html)  
+  - _One way to limit search results to a specific topic is to search for sites with URLs that contain your topic keyword. For instance, if you need to know where to ..._
 
-### theundercoverrecruiter.com — 1 result(s)
+### www.caljobs.ca.gov — 1 result(s)
 
-- [How to Find Hidden Jobs with an Easy Google Search](https://theundercoverrecruiter.com/find-hidden-jobs-google/)  
-  - _Find unadvertised jobs online by using a clever Google search technique. Search corporate Applicant Tracking Systems for jobs with this ..._
-
-### www.apollotechnical.com — 1 result(s)
-
-- [The 54 Best Job Search Websites (2026) | Updated List](https://www.apollotechnical.com/best-job-search-websites/)  
-  - _The best job search websites in 2026 are LinkedIn, Indeed, ZipRecruiter, Google Jobs and Glassdoor for general searches, plus niche boards like Dice (tech), ..._
+- [CalJOBS - Job Seeker Services - Job Search Options](https://www.caljobs.ca.gov/vosnet/jobbanks/jobsearchcriteriaquick.aspx) — `jobs`  
+  - _Job Seeker Services - Job Search Options - Standard Job Search ... Please choose one of the methods below to view available job openings in the area you selected._
 
 ### www.careerbuilder.com — 1 result(s)
 
 - [CareerBuilder® - Search Jobs Hiring Now](https://www.careerbuilder.com/)  
   - _Find your next job with CareerBuilder. Browse millions of recent job listings, upload your resume, get job alerts & let employers find you today._
+
+### www.careeronestop.org — 1 result(s)
+
+- [Job Search](https://www.careeronestop.org/JobSearch/job-search.aspx) — `jobs`  
+  - _Plan your job search. Create a job search plan · Gather your documents · Your knowledge, skills, and abilities (KSAs) · Research employers._
 
 ### www.careervillage.org — 1 result(s)
 
@@ -138,33 +137,23 @@ _Engine: serpapi  |  Generated: 2026-12-24T04:52:27.162750+00:00  |  Results: 46
 
 ### www.facebook.com — 1 result(s)
 
-- [8 Websites to Find Startup Jobs Before Everyone Applies](https://www.facebook.com/iakinlabila/posts/8-websites-to-find-jobs-before-everyone-starts-applying/1800087437856494/)  
-  - _Ten of these job boards have been listed here, out of which you need to have atleast five of them on your phone. 1. www.indeed.com 2. www._
+- [Stop Applying on Naukri, LinkedIn, Indeed: Find Hidden Jobs ...](https://www.facebook.com/BeingGulzaar/videos/how-to-find-hidden-job-opportunities-using-google-search-tired-of-scrolling-thro/2908746639488221/)  
+  - _In this guide, you'll learn how to use Google search operators to find job listings across Applicant Tracking Systems (ATS) such as Workday, ..._
 
 ### www.google.com — 1 result(s)
 
-- [Search for your career at Google.](https://www.google.com/about/careers/applications/) — `careers`  
-  - _Join Google Careers and build what's next, today. Explore career opportunities in engineering, design, sales, hardware, and more. Make a global impact with ..._
+- [San Francisco - Careers](https://www.google.com/about/careers/applications/locations/san-francisco/) — `careers`  
+  - _Built on a foundation of community, creativity, and collaboration, San Francisco is home to generations of passionate people who want to change the world._
 
-### www.inc.com — 1 result(s)
+### www.iitjobs.com — 1 result(s)
 
-- [The 16 Best Job Search Engines in 2019 - Inc. Magazine](https://www.inc.com/larry-kim/the-16-best-job-search-engines-in-2019.html)  
-  - _This website features job openings, company profiles and reviews, salary listings, and so on. Indeed was designed to connect job seekers and ..._
-
-### www.inhersight.com — 1 result(s)
-
-- [A Comprehensive List of Job Search Sites](https://www.inhersight.com/blog/guide/job-search-sites)  
-  - _A comprehensive list of all the places online you can search for jobs, find freelance work, get matched to employers, or find flexible work opportunities._
-
-### www.instahyre.com — 1 result(s)
-
-- [Job Search | Find High Paying Jobs](https://www.instahyre.com/search-jobs/) — `search`  
-  - _Want to level up your career? Apply to 131716+ highest paying jobs at more than 30000 MNCs and startups. Get discovered by top employers._
+- [iitjobs - Global Tech Job Portal | IT, Software & Remote Jobs](https://www.iitjobs.com/)  
+  - _Something went wrong! We've been notified and are working to fix the issue. Try again._
 
 ### www.itjobsweb.com — 1 result(s)
 
 - [ITJobsWeb.com - The #1 Source for Tech Job Postings ...](https://www.itjobsweb.com/)  
-  - _Tech Jobs, Employment, Resources for Tech Professionals. Search thousands of jobs. Browse tech careers, employment and advice._
+  - _Search thousands of jobs. Browse tech careers, employment and advice. Business Analyst, Database, Developer, Engineer, Network, Project Manager, Software and ..._
 
 ### www.learnhowtobecome.org — 1 result(s)
 
@@ -176,30 +165,25 @@ _Engine: serpapi  |  Generated: 2026-12-24T04:52:27.162750+00:00  |  Results: 46
 - [InURL Search Explained](https://www.link-assistant.com/seo-wiki/inurl-search/)  
   - _InURL search is a query technique used to find web pages with specific words or phrases in their URLs with the help of the inurl: operator._
 
-### www.liveinlou.com — 1 result(s)
+### www.linkedin.com — 1 result(s)
 
-- [Places Hiring in Louisville KY, Jobs, Career Opportunities](https://www.liveinlou.com/jobs-list/) — `jobs`  
-  - _With more than 16,000 open jobs across every industry, the Greater Louisville region is the perfect place to start, grow, or change your career._
+- [Find US Jobs, Internships, Jobs Near Me](https://www.linkedin.com/jobs) — `jobs`  
+  - _Find the right job or internship for you · Engineering · Business Development · Finance · Administrative Assistant · Retail Associate · Customer Service · Operations ..._
 
 ### www.naukri.com — 1 result(s)
 
-- [Url Jobs - 1100 Url Job Vacancies In December 2026](https://www.naukri.com/url-jobs) — `jobs`  
-  - _Apply To 1100 Url Jobs Available On Naukri.com, India's No.1 Job Portal. Explore Url Job Vacancies In Your Desired Locations Now!_
+- [726 Job Vacancies In Howrah Usa December 2026](https://www.naukri.com/jobs-in-howrah-usa) — `jobs`  
+  - _Apply To Jobs In Howrah Usa On Naukri.com India's No. 1 Job Portal. Explore Latest Job Vacancies In Howrah Usa Across Top Companies Now!_
 
 ### www.roberthalf.com — 1 result(s)
 
 - [25 Job Search Sites and Job Boards, Starting With Ours](https://www.roberthalf.com/us/en/insights/landing-job/best-job-search-sites-job-boards)  
   - _You can submit your resume, apply for contract or permanent positions, and subscribe to job alerts to stay updated on brand-new opportunities._
 
-### www.snagajob.com — 1 result(s)
+### www.simplyhired.com — 1 result(s)
 
-- [Job Search for Hourly & Local Jobs Hiring Now](http://www.snagajob.com/)  
-  - _Search for hourly and local jobs hiring in your area with Snagajob. Find your next full-time, part-time, gig, or shift fast._
-
-### www.techfetch.com — 1 result(s)
-
-- [Techfetch - Top US IT Job Board | Tech Jobs Portal in USA](https://www.techfetch.com/)  
-  - _Techfetch is a leading tech job board serving over 2.5 million users in the US. A complete IT job portal for USA recruiters and candidates. Sign up Today!_
+- [SimplyHired: Job Search Engine](https://www.simplyhired.com/)  
+  - _Browse SimplyHired for jobs, view local and national salary information, discover companies, and learn about the job market in a specific city._
 
 ### www.upwork.com — 1 result(s)
 
@@ -214,9 +198,9 @@ _Engine: serpapi  |  Generated: 2026-12-24T04:52:27.162750+00:00  |  Results: 46
 ### www.workonward.com — 1 result(s)
 
 - [Job Map: Find Local Jobs Near You on a Map | WorkOnward](https://www.workonward.com/en)  
-  - _Get matched with local jobs in minutes — or hire qualified neighbors within 48 hours. Search jobs and locations. See live job matches on the map instantly._
+  - _Find local jobs on an interactive map. Browse hourly positions, part-time work, and full-time careers in your neighborhood. within 48 hours._
 
 ### www.youtube.com — 1 result(s)
 
-- [Move to Myrtle Beach How to find a job](https://www.youtube.com/watch?v=gOd80bSD2sE)  
-  - _Myrtle Beach jobs? How do I get a job in Myrtle Beach? Watch this video when you find out. In this video I will give you ideas on how to ..._
+- [8 Job Search Engines to Land Your Next Role](https://www.youtube.com/watch?v=4FP4Dj6a0fs&vl=en)  
+  - _This video breaks down eight of the most popular job search engines, covering how each platform works, what it costs, and the pros and cons to ..._
